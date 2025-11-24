@@ -1,0 +1,21 @@
+/* Estilos personalizados adicionales */
+.container {
+    max-width: 1200px;
+}
+
+/* Mejoras de responsive design */
+@media (max-width: 768px) {
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .px-6 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .py-4 {
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+    }
+}
